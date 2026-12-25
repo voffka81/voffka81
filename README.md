@@ -30,6 +30,12 @@ Median of three completed runs per editor on the same solution. Preliminary, wor
 
 Cross-platform IPTV application with a shared .NET core, Avalonia desktop UI and .NET MAUI Android client.
 
+| Channel browser | Player |
+| --- | --- |
+| [![IPTVplayer channel picker](https://raw.githubusercontent.com/voffka81/IPTVplayer/master/docs/release-assets/2.0.0/channel-picker.png)](https://github.com/voffka81/IPTVplayer) | [![IPTVplayer playback](https://raw.githubusercontent.com/voffka81/IPTVplayer/master/docs/release-assets/2.0.0/player.png)](https://github.com/voffka81/IPTVplayer) |
+
+*Screenshots from version 2.0.0.*
+
 ### [ZX_sharp](https://github.com/voffka81/ZX_sharp)
 
 An exploration of ZX Spectrum emulation in C#.
